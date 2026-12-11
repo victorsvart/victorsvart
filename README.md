@@ -10,11 +10,11 @@ I pick the right tool for the job.
 
 Currently building at Fetchly. Terminal first, Neovim is home.
 
-```
+<pre>
 location  Rio de Janeiro, Brazil
-email     pessoal@victormello.com
-linkedin  linkedin.com/in/victorsvart
-```
+email     <a href="mailto:pessoal@victormello.com">pessoal@victormello.com</a>
+linkedin  <a href="https://www.linkedin.com/in/victorgmmoraes">linkedin.com/in/victorgmmoraes</a>
+</pre>
 
 ---
 
