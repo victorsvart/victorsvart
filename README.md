@@ -19,14 +19,6 @@ linkedin  linkedin.com/in/victorsvart
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=victorsvart&show_icons=true&theme=github_dark&hide_border=true" alt="victorsvart stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=victorsvart&layout=compact&theme=github_dark&hide_border=true&hide=html,tex,scss" alt="top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=victorsvart&theme=github-dark-blue&hide_border=true" alt="contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=victorsvart&theme=github-dark&hide_border=true" alt="contribution activity" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=victorsvart&theme=github_dark" alt="repos per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=victorsvart&theme=github_dark" alt="most commit language" />
 </p>
