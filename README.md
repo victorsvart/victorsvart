@@ -1,24 +1,32 @@
-<h3 align="center">🇧🇷 Software Engineer</h3>
+<h3 align="center">Victor Mello</h3>
 
-```yaml
-📍 Location:         Rio de Janeiro, Brazil
-📫 Contact:          victormoraespt4@gmail.com
+<p align="center">
+  Software engineer from Rio de Janeiro, Brazil.
+</p>
 
-Feel free to reach out!
+---
+
+I pick the right tool for the job.
+
+Currently building at Fetchly. Terminal first, Neovim is home.
+
+```
+location  Rio de Janeiro, Brazil
+email     pessoal@victormello.com
+linkedin  linkedin.com/in/victorsvart
 ```
 
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=victorsvart&show_icons=true&theme=github_dark" alt="victorsvart stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=victorsvart&layout=compact&theme=github_dark&hide=html,tex,scss" />
+  <img src="https://github-readme-stats.vercel.app/api?username=victorsvart&show_icons=true&theme=github_dark&hide_border=true" alt="victorsvart stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=victorsvart&layout=compact&theme=github_dark&hide_border=true&hide=html,tex,scss" alt="top languages" />
 </p>
 
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=victorsvart&theme=github-dark-blue&hide_border=true" alt="contribution streak" />
+</p>
 
-### You can contact me at:
-
-<p align="left">
-  <a href="mailto:victormoraespt4@gmail.com"><img src="https://img.shields.io/badge/email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/victorsvart"><img src="https://img.shields.io/badge/linkedin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=victorsvart&theme=github-dark&hide_border=true" alt="contribution activity" />
 </p>
